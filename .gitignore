@@ -1,0 +1,22 @@
+# Environments
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Blender auto-saves
+*.blend1
+*.blend2
+crash.blend
+
+# Temp and Output
+temp_blender_clean.svg
+blender_debug_log.txt
+floorplan.blend
+floorplan.glb
+*.blend
+
+# OS generated files
+.DS_Store
+Thumbs.db

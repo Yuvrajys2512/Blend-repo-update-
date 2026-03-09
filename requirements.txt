@@ -1,0 +1,4 @@
+streamlit
+python-dotenv
+# and any others used by blendercall.py (typically just standard library, maybe some blender specific if external)
+# I should double check blendercall.py to see if there's any external lib. Usually blender uses its bundled python.

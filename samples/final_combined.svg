@@ -1,0 +1,82 @@
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" viewBox="0 0 1128.9999999999998 828" width="1128.9999999999998" height="828">
+  <ns0:g id="wall">
+    <ns0:rect id="wall-0003" x="50" y="300" width="427.9999999999999" height="7.999999999999998" fill="#222222" />
+    <ns0:rect id="wall-0006" x="849.9999999999999" y="110.00000000000003" width="227.00000000000003" height="7.999999999999998" fill="#222222" />
+    <ns0:rect id="wall-0015" x="469.9999999999999" y="110.00000000000003" width="228" height="7.999999999999998" fill="#222222" />
+    <ns0:rect id="wall-0008" x="459.9999999999999" y="770" width="619" height="7.999999999999998" fill="#222222" />
+    <ns0:rect id="wall-0010" x="685.9999999999998" y="460" width="391.9999999999999" height="7.999999999999998" fill="#222222" />
+    <ns0:rect id="wall-0011" x="909.9999999999998" y="369.99999999999994" width="167.99999999999991" height="7.999999999999998" fill="#222222" />
+    <ns0:rect id="wall-0035" x="524" y="369.99999999999994" width="144" height="7.999999999999998" fill="#222222" />
+    <ns0:rect id="wall-0012" x="997.9999999999999" y="190.00000000000003" width="79.99999999999999" height="7.999999999999998" fill="#222222" />
+    <ns0:rect id="wall-0014" x="249.99999999999994" y="420" width="138" height="7.999999999999998" fill="#222222" />
+    <ns0:rect id="wall-0016" x="727.9999999999998" y="350" width="189.99999999999997" height="7.999999999999998" fill="#222222" />
+    <ns0:rect id="wall-0026" x="689.9999999999998" y="50" width="161.99999999999997" height="7.999999999999998" fill="#222222" />
+    <ns0:rect id="wall-0027" x="249.99999999999994" y="560" width="543" height="7.999999999999998" fill="#222222" />
+    <ns0:rect id="wall-0028" x="249.99999999999994" y="500" width="135" height="7.999999999999998" fill="#222222" />
+    <ns0:rect id="wall-0032" x="779.9999999999999" y="510" width="67.99999999999999" height="7.999999999999998" fill="#222222" />
+    <ns0:rect id="wall-0036" x="416.99999999999994" y="479.9999999999999" width="227" height="7.999999999999998" fill="#222222" />
+    <ns0:rect id="wall-0037" x="50" y="640" width="417.9999999999999" height="7.999999999999998" fill="#222222" />
+    <ns0:rect id="wall-0001" x="560" y="369.99999999999994" width="7.999999999999998" height="117.99999999999999" fill="#222222" />
+    <ns0:rect id="wall-0002" x="1070" y="471.9999999999999" width="7.999999999999998" height="305.9999999999999" fill="#222222" />
+    <ns0:rect id="wall-0009" x="1070" y="369.99999999999994" width="7.999999999999998" height="88" fill="#222222" />
+    <ns0:rect id="wall-0022" x="1070" y="110.00000000000003" width="7.999999999999998" height="74.99999999999999" fill="#222222" />
+    <ns0:rect id="wall-0025" x="1070" y="199" width="7.999999999999998" height="179" fill="#222222" />
+    <ns0:rect id="wall-0004" x="50" y="300" width="7.999999999999998" height="348" fill="#222222" />
+    <ns0:rect id="wall-0005" x="359.9999999999999" y="560" width="7.999999999999998" height="88" fill="#222222" />
+    <ns0:rect id="wall-0013" x="359.9999999999999" y="300" width="7.999999999999998" height="127.99999999999997" fill="#222222" />
+    <ns0:rect id="wall-0007" x="459.9999999999999" y="644.9999999999998" width="7.999999999999998" height="125.99999999999999" fill="#222222" />
+    <ns0:rect id="wall-0017" x="739.9999999999998" y="350" width="7.999999999999998" height="117.99999999999999" fill="#222222" />
+    <ns0:rect id="wall-0018" x="849.9999999999999" y="53" width="7.999999999999998" height="64.99999999999999" fill="#222222" />
+    <ns0:rect id="wall-0019" x="929.9999999999998" y="369.99999999999994" width="7.999999999999998" height="97.99999999999997" fill="#222222" />
+    <ns0:rect id="wall-0020" x="469.9999999999999" y="110.00000000000003" width="7.999999999999998" height="188" fill="#222222" />
+    <ns0:rect id="wall-0039" x="469.9999999999999" y="308" width="7.999999999999998" height="180" fill="#222222" />
+    <ns0:rect id="wall-0021" x="839.9999999999998" y="510" width="7.999999999999998" height="205.99999999999994" fill="#222222" />
+    <ns0:rect id="wall-0023" x="249.99999999999994" y="300" width="7.999999999999998" height="348" fill="#222222" />
+    <ns0:rect id="wall-0024" x="689.9999999999998" y="50" width="7.999999999999998" height="67.99999999999999" fill="#222222" />
+    <ns0:rect id="wall-0030" x="659.9999999999999" y="110.00000000000003" width="7.999999999999998" height="338.9999999999999" fill="#222222" />
+    <ns0:rect id="wall-0031" x="379.99999999999983" y="420" width="7.999999999999998" height="61.99999999999998" fill="#222222" />
+    <ns0:rect id="wall-0033" x="909.9999999999998" y="110.00000000000003" width="7.999999999999998" height="233" fill="#222222" />
+    <ns0:rect id="wall-0034" x="699.9999999999998" y="581" width="7.999999999999998" height="197" fill="#222222" />
+    <ns0:rect id="wall-0038" x="669.9999999999998" y="661" width="7.999999999999998" height="117.00000000000001" fill="#222222" />
+  </ns0:g>
+  <ns0:g id="door">
+    <ns0:rect id="b8582921-5484-4286-9709-898031e4acea" x="521" y="560" width="35" height="7.999999999999998" fill="#8B4513" />
+    <ns0:rect id="2b308c56-4ffb-4d78-8f02-34908138506e" x="249.99999999999994" y="514" width="7.999999999999998" height="40.999999999999986" fill="#8B4513" />
+    <ns0:rect id="ca153d95-d76c-467c-bf68-41e145b4da37" x="391.99999999999983" y="560" width="37.99999999999999" height="7.999999999999998" fill="#8B4513" />
+    <ns0:rect id="6f01e80d-d5ea-48a8-9ef3-6c0fc097d06f" x="469.9999999999999" y="383.9999999999999" width="7.999999999999998" height="37" fill="#8B4513" />
+    <ns0:rect id="25d8844b-0c65-4b92-9273-2a84934b2b1b" x="739.9999999999998" y="396.9999999999999" width="7.999999999999998" height="39.999999999999986" fill="#8B4513" />
+    <ns0:rect id="fa5a9e21-28a5-4336-9677-bc125e6a4a46" x="249.99999999999994" y="569" width="7.999999999999998" height="40.999999999999986" fill="#8B4513" />
+    <ns0:rect id="fe5f01ad-0893-4297-84b1-0d112389d03f" x="1003.9999999999999" y="460" width="37.99999999999999" height="7.999999999999998" fill="#8B4513" />
+    <ns0:rect id="d056bcdb-ee39-4912-a3c2-570270657a98" x="476.99999999999983" y="479.9999999999999" width="40.999999999999986" height="7.999999999999998" fill="#8B4513" />
+    <ns0:rect id="79ddb739-6db3-4ad4-87be-20b7339dde6c" x="249.99999999999994" y="377.99999999999994" width="7.999999999999998" height="39.999999999999986" fill="#8B4513" />
+    <ns0:rect id="f3a9fa90-8e73-46b4-9b45-a1e498bd252f" x="315.99999999999994" y="500" width="37" height="7.999999999999998" fill="#8B4513" />
+    <ns0:rect id="550626d0-0cc5-490c-90b8-9e0be10c6244" x="421.99999999999994" y="479.9999999999999" width="37.99999999999999" height="7.999999999999998" fill="#8B4513" />
+    <ns0:rect id="2bf11a9b-f1d3-46f1-94ea-6a7980dc69d9" x="683.9999999999998" y="460" width="38.999999999999986" height="7.999999999999998" fill="#8B4513" />
+    <ns0:rect id="bf78afd0-4885-4fb8-b50d-7116d93eda72" x="841.9999999999999" y="510" width="7.999999999999998" height="7.999999999999998" fill="#8B4513" />
+    <ns0:rect id="e1b15ef0-b2dd-41b8-9726-123b44ee79d4" x="659.9999999999999" y="399" width="7.999999999999998" height="41.999999999999986" fill="#8B4513" />
+    <ns0:rect id="52c14178-284e-4620-9691-f7820fedd1ec" x="953.9999999999998" y="110.00000000000003" width="40.999999999999986" height="7.999999999999998" fill="#8B4513" />
+    <ns0:rect id="f3a10033-087b-4478-a1dc-0ef7b9f4b6c0" x="993.9999999999999" y="131" width="9.999999999999996" height="39.999999999999986" fill="#8B4513" />
+    <ns0:rect id="32ee9c3d-b1d4-4f7a-9769-9533278ee85a" x="665.9999999999998" y="582" width="7.999999999999998" height="72" fill="#8B4513" />
+    <ns0:rect id="9661a8dc-4b04-442d-968b-e889e7d34417" x="1070" y="660" width="7.999999999999998" height="38.999999999999986" fill="#8B4513" />
+    <ns0:rect id="8156d038-e16d-44bd-aa27-8dd4d220b9cb" x="998.9999999999998" y="130" width="9" height="42.999999999999986" fill="#8B4513" />
+    <ns0:rect id="d298932b-3806-4104-8d8f-8511339e33e2" x="909.9999999999998" y="307" width="7.999999999999998" height="39.999999999999986" fill="#8B4513" />
+    <ns0:rect id="d118a02a-e24c-474a-9e2e-1914f172eded" x="849.9999999999999" y="715" width="70" height="7.999999999999998" fill="#8B4513" />
+    <ns0:rect id="cb6c0fb6-ade7-42e6-b5ab-8a1d72e9bc09" x="944.9999999999999" y="770" width="40.999999999999986" height="7.999999999999998" fill="#8B4513" />
+    <ns0:rect id="94b1c5b1-508d-43fd-be4d-e5c4815c47a1" x="681" y="348" width="47" height="7.999999999999998" fill="#8B4513" />
+    <ns0:rect id="f93b795e-17f5-4d77-9934-2d75f792fed9" x="1011.9999999999999" y="110.00000000000003" width="42.999999999999986" height="7.999999999999998" fill="#8B4513" />
+    <ns0:rect id="2d713f3c-d647-4863-806f-34f886bce8c9" x="851.9999999999998" y="711.9999999999998" width="44" height="7.999999999999998" fill="#8B4513" />
+  </ns0:g>
+  <ns0:g id="window">
+    <ns0:rect id="80271142-c12e-4c8c-a9d9-b72044817094" x="50" y="527" width="7.999999999999998" height="42.999999999999986" fill="#0000FF" />
+    <ns0:rect id="ef960a64-3c4f-4991-9c0b-93ee26cbaede" x="50" y="380.99999999999994" width="7.999999999999998" height="42.999999999999986" fill="#0000FF" />
+    <ns0:rect id="f02874ec-fa94-4295-b184-a5034da55c79" x="1070" y="485.9999999999999" width="7.999999999999998" height="37.99999999999999" fill="#0000FF" />
+    <ns0:rect id="9ad2c619-8349-404d-aa59-8521202f8f87" x="570.9999999999999" y="770" width="40.999999999999986" height="7.999999999999998" fill="#0000FF" />
+    <ns0:rect id="698f3dc0-2918-4c93-b9f3-8aaeedd3cc16" x="752.9999999999998" y="770" width="44" height="7.999999999999998" fill="#0000FF" />
+    <ns0:rect id="754206d8-9675-4b8c-be24-d1ffdf2d4ee4" x="97.99999999999997" y="640" width="44" height="7.999999999999998" fill="#0000FF" />
+    <ns0:rect id="b8519175-0505-45ae-8b96-9b2b0cd25f7d" x="839.9999999999998" y="656" width="7.999999999999998" height="41.999999999999986" fill="#0000FF" />
+    <ns0:rect id="a7abbefb-19b0-4aa5-81dc-7f6687f32bed" x="372.9999999999999" y="640" width="44" height="7.999999999999998" fill="#0000FF" />
+    <ns0:rect id="313bb4d8-c86e-44cb-9e26-33fceaed1eaf" x="469.9999999999999" y="171" width="7.999999999999998" height="89" fill="#0000FF" />
+    <ns0:rect id="d1ec38d6-635b-4de9-acc4-b68e11c6426a" x="1070" y="415" width="7.999999999999998" height="38.999999999999986" fill="#0000FF" />
+  </ns0:g>
+<ns0:g id="room-labels" pointer-events="none"><ns0:rect x="582.2" y="232.8" width="130.0" height="42.0" fill="#FFFFFF" fill-opacity="0.9" stroke="#000000" stroke-width="1" rx="8" ry="8" /><ns0:text x="647.2" y="253.8" fill="#000000" font-size="24" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" dominant-baseline="middle" stroke="#FFFFFF" stroke-width="3" paint-order="stroke">BEDROOM</ns0:text><ns0:rect x="800.2" y="228.5" width="130.0" height="42.0" fill="#FFFFFF" fill-opacity="0.9" stroke="#000000" stroke-width="1" rx="8" ry="8" /><ns0:text x="865.2" y="249.5" fill="#000000" font-size="24" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" dominant-baseline="middle" stroke="#FFFFFF" stroke-width="3" paint-order="stroke">BEDROOM</ns0:text><ns0:rect x="1018.2" y="253.2" width="88.0" height="42.0" fill="#FFFFFF" fill-opacity="0.9" stroke="#000000" stroke-width="1" rx="8" ry="8" /><ns0:text x="1062.2" y="274.2" fill="#000000" font-size="24" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" dominant-baseline="middle" stroke="#FFFFFF" stroke-width="3" paint-order="stroke">BATH</ns0:text><ns0:rect x="338.5" y="382.8" width="88.0" height="42.0" fill="#FFFFFF" fill-opacity="0.9" stroke="#000000" stroke-width="1" rx="8" ry="8" /><ns0:text x="382.5" y="403.8" fill="#000000" font-size="24" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" dominant-baseline="middle" stroke="#FFFFFF" stroke-width="3" paint-order="stroke">BATH</ns0:text><ns0:rect x="452.5" y="380.0" width="88.0" height="42.0" fill="#FFFFFF" fill-opacity="0.9" stroke="#000000" stroke-width="1" rx="8" ry="8" /><ns0:text x="496.5" y="401.0" fill="#000000" font-size="24" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" dominant-baseline="middle" stroke="#FFFFFF" stroke-width="3" paint-order="stroke">BATH</ns0:text><ns0:rect x="1041.2" y="432.8" width="88.0" height="42.0" fill="#FFFFFF" fill-opacity="0.9" stroke="#000000" stroke-width="1" rx="8" ry="8" /><ns0:text x="1085.2" y="453.8" fill="#000000" font-size="24" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" dominant-baseline="middle" stroke="#FFFFFF" stroke-width="3" paint-order="stroke">BATH</ns0:text><ns0:rect x="125.2" y="495.0" width="214.0" height="42.0" fill="#FFFFFF" fill-opacity="0.9" stroke="#000000" stroke-width="1" rx="8" ry="8" /><ns0:text x="232.2" y="516.0" fill="#000000" font-size="24" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" dominant-baseline="middle" stroke="#FFFFFF" stroke-width="3" paint-order="stroke">BEDROOM SUITE</ns0:text><ns0:rect x="940.5" y="598.0" width="214.0" height="42.0" fill="#FFFFFF" fill-opacity="0.9" stroke="#000000" stroke-width="1" rx="8" ry="8" /><ns0:text x="1047.5" y="619.0" fill="#000000" font-size="24" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" dominant-baseline="middle" stroke="#FFFFFF" stroke-width="3" paint-order="stroke">BEDROOM SUITE</ns0:text><ns0:rect x="582.2" y="661.8" width="130.0" height="42.0" fill="#FFFFFF" fill-opacity="0.9" stroke="#000000" stroke-width="1" rx="8" ry="8" /><ns0:text x="647.2" y="682.8" fill="#000000" font-size="24" font-weight="bold" font-family="Arial, sans-serif" text-anchor="middle" dominant-baseline="middle" stroke="#FFFFFF" stroke-width="3" paint-order="stroke">BEDROOM</ns0:text></ns0:g></ns0:svg>
+<!-- DEBUG: COLOR_FIX_V2 -->
